@@ -4,24 +4,9 @@
 A fun, responsive browser game built using **HTML**, **CSS**, and **JavaScript**.
 Your goal is simple — click the moles that pop up before they disappear to score points!
 
----
-
-## 🛠️ Setup Instructions (for MacBook)
-
-1. Open **VS Code** (or any code editor).
-2. Create a new folder named `whack-a-mole`.
-3. Inside it, create three files:
-
    * `index.html`
    * `style.css`
-   * `script.js`
-4. Copy the respective code into each file (from the provided source).
-5. Open `index.html` in your browser to play the game.
-
-   * You can double-click the file, or
-   * In VS Code, use the **Live Server** extension for instant preview.
-
----
+   * `script.js'
 
 ## 🕹️ How to Play
 
@@ -60,6 +45,4 @@ whack-a-mole/
 └── script.js       # Game logic and interactivity
 ```
 
----
 
-Enjoy coding and have fun whacking! 🐹
