@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #000000;
+}
+
+#game-container {
+    text-align: center;
+    background-color: rgb(145, 228, 158);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 90vw; /* Responsive: max 90% of viewport width */
+    width: 400px; /* Default width for larger screens */
+}
+
+h1 {
+    font-size: 2rem; /* Responsive font */
+}
+
+#score, #timer {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns, flexible */
+    gap: 10px;
+    margin: 20px 0;
+    width: 100%; /* Full width of container */
+    max-width: 300px; /* Limit for small screens */
+}
+
+.hole {
+    width: 100%; /* Responsive to grid cell */
+    aspect-ratio: 1; /* Square holes */
+    background-color: #7a3503; /* Brown dirt color */
+    border-radius: 50%;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.mole {
+    width: 80%;
+    height: 80%;
+    background-color: #62370c; /* Mole color */
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: none; /* Hidden by default */
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #4CAF50;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #000000;
+}
+
+#game-over {
+    margin-top: 20px;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) { /* Tablets and phones */
+    #game-container {
+        width: 95vw; /* Almost full width on small screens */
+        padding: 15px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    #grid {
+        max-width: 250px;
+        gap: 8px;
+    }
+    .hole {
+        aspect-ratio: 1;
+    }
+    button {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 480px) { /* Small phones */
+    #game-container {
+        width: 100vw;
+        padding: 10px;
+    }
+    h1 {
+        font-size: 1.2rem;
+    }
+    #grid {
+        max-width: 200px;
+        gap: 5px;
+    }
+    #score, #timer {
+        font-size: 1rem;
+    }
+}
